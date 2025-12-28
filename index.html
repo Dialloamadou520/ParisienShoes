@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parisien Shoes - Chaussures Homme au Meilleur Prix</title>
+    <meta name="description" content="Boutique en ligne de chaussures pour hommes. Style, confort et prix accessibles. Tailles 30 à 45 disponibles.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="9a221afc-ee34-4df3-80c2-e87894078fd1.jfif" alt="Parisien Shoes" class="logo-icon">
+                    <span class="logo-text">Parisien Shoes</span>
+                </div>
+                
+                <div class="nav-links">
+                    <a href="#home" class="nav-link active">Accueil</a>
+                    <a href="#products" class="nav-link">Produits</a>
+                    <a href="#about" class="nav-link">À propos</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+
+                <div class="nav-actions">
+                    <button class="search-btn" id="searchBtn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                    <button class="cart-btn" id="cartBtn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <div class="search-overlay" id="searchOverlay">
+            <div class="search-container">
+                <input type="text" class="search-input" id="searchInput" placeholder="Rechercher des chaussures...">
+                <button class="search-close" id="searchClose">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-background">
+                <div class="hero-shape hero-shape-1"></div>
+                <div class="hero-shape hero-shape-2"></div>
+                <div class="hero-shape hero-shape-3"></div>
+            </div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <img src="9a221afc-ee34-4df3-80c2-e87894078fd1.jfif" alt="Parisien Shoes" class="badge-icon">
+                        <span class="badge-text">Parisien Shoes</span>
+                    </div>
+                    <h1 class="hero-title">
+                        La chaussure homme
+                        <span class="hero-highlight">au meilleur prix</span>
+                    </h1>
+                    <p class="hero-subtitle">Style, confort et élégance sans se ruiner. Découvrez notre collection exclusive de chaussures pour hommes avec des prix imbattables.</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Modèles</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">16</div>
+                            <div class="stat-label">Tailles (30-45)</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">10k+</div>
+                            <div class="stat-label">Clients satisfaits</div>
+                        </div>
+                    </div>
+                    <div class="hero-actions">
+                        <button class="cta-button cta-primary" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+                            <span>Découvrir la collection</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </button>
+                        <button class="cta-button cta-secondary" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">
+                            En savoir plus
+                        </button>
+                    </div>
+                    <div class="hero-features">
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                            <span>Livraison rapide</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                            <span>Service client 24/7</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Garantie qualité</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-main">
+                            <img src="9a221afc-ee34-4df3-80c2-e87894078fd1.jfif" alt="Parisien Shoes" class="shoe-display">
+                            <div class="image-badge badge-1">
+                                <span class="badge-value">-40%</span>
+                                <span class="badge-label">Promo</span>
+                            </div>
+                            <div class="image-badge badge-2">
+                                <span class="badge-value">⭐ 4.8</span>
+                                <span class="badge-label">Note</span>
+                            </div>
+                        </div>
+                        <div class="floating-card card-1">
+                            <div class="card-emoji">👟</div>
+                            <div class="card-info">
+                                <div class="card-name">Sneaker Urban</div>
+                                <div class="card-price">5 400 FCFA</div>
+                            </div>
+                        </div>
+                        <div class="floating-card card-2">
+                            <div class="card-emoji">🥿</div>
+                            <div class="card-info">
+                                <div class="card-name">Mocassin Cuir</div>
+                                <div class="card-price">6 750 FCFA</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">💰</div>
+                        <h3>Prix très bas toute l'année</h3>
+                        <p>Des tarifs imbattables sans compromis sur la qualité</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⭐</div>
+                        <h3>Qualité sélectionnée</h3>
+                        <p>Chaque modèle est choisi avec soin pour votre satisfaction</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📏</div>
+                        <h3>Tailles rares disponibles</h3>
+                        <p>Du 30 au 45, nous avons la taille qu'il vous faut</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🚚</div>
+                        <h3>Livraison fiable</h3>
+                        <p>Expédition rapide et suivi de votre commande</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-section" id="products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Notre Collection</h2>
+                    <p class="section-subtitle">Découvrez nos modèles tendance et intemporels</p>
+                </div>
+
+                <div class="filters-bar">
+                    <div class="filter-group">
+                        <label>Catégorie:</label>
+                        <select id="categoryFilter" class="filter-select">
+                            <option value="all">Toutes</option>
+                            <option value="classique">Classiques</option>
+                            <option value="sneaker">Sneakers</option>
+                            <option value="ville">Ville</option>
+                            <option value="decontracte">Décontractées</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Taille:</label>
+                        <select id="sizeFilter" class="filter-select">
+                            <option value="all">Toutes</option>
+                            <option value="30-35">30-35</option>
+                            <option value="36-40">36-40</option>
+                            <option value="41-45">41-45</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Prix:</label>
+                        <select id="priceFilter" class="filter-select">
+                            <option value="all">Tous</option>
+                            <option value="0-50">0 - 5 000 FCFA</option>
+                            <option value="50-100">5 000 - 8 000 FCFA</option>
+                            <option value="100+">8 000+ FCFA</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="productsGrid">
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Parisien Shoes</h2>
+                        <h3>Votre référence pour les chaussures hommes</h3>
+                        <p>Parisien Shoes est une boutique en ligne spécialisée dans la vente de chaussures pour hommes, alliant style, confort et prix très accessibles. Notre mission est simple : permettre à chaque homme de se chausser avec élégance sans se ruiner.</p>
+                        <p>Nous proposons une large gamme de chaussures adaptées à tous les styles et à toutes les occasions. Chez Parisien Shoes, la diversité des tailles est une priorité. Nos modèles sont disponibles du 30 au 45, afin de répondre aux besoins de tous nos clients, sans exception.</p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label">Modèles</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">16</div>
+                                <div class="stat-label">Tailles</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">10k+</div>
+                                <div class="stat-label">Clients</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="images/products/d855cd50-7c8b-43f1-bfff-fd50e5aac805.jfif" alt="Parisien Shoes Collection" class="about-image-main">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-content">
+                    <h2>Contactez-nous</h2>
+                    <p>Une question ? Notre équipe est là pour vous aider</p>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-input" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-input" rows="5" placeholder="Votre message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Parisien Shoes</h4>
+                    <p>La chaussure homme au meilleur prix</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#products">Produits</a></li>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Retours</a></li>
+                        <li><a href="#">CGV</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Parisien Shoes. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Panier</h3>
+            <button class="cart-close" id="cartClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <p>Votre panier est vide</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">0€</span>
+            </div>
+            <button class="checkout-button">Commander</button>
+        </div>
+    </div>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-content">
+            <button class="modal-close" id="checkoutClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="checkout-body">
+                <h2 class="checkout-title">Finaliser la commande</h2>
+                <p class="checkout-subtitle">Remplissez vos informations pour valider votre commande</p>
+                
+                <div class="checkout-sections">
+                    <div class="checkout-form-section">
+                        <h3>Informations de livraison</h3>
+                        <form id="checkoutForm" class="checkout-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Nom complet *</label>
+                                    <input type="text" name="fullName" class="form-input" required placeholder="Votre nom complet">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Téléphone *</label>
+                                    <input type="tel" name="phone" class="form-input" required placeholder="+237 6XX XXX XXX">
+                                </div>
+                                <div class="form-group">
+                                    <label>Email</label>
+                                    <input type="email" name="email" class="form-input" placeholder="votre@email.com">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Ville *</label>
+                                    <input type="text" name="city" class="form-input" required placeholder="Votre ville">
+                                </div>
+                                <div class="form-group">
+                                    <label>Quartier *</label>
+                                    <input type="text" name="district" class="form-input" required placeholder="Votre quartier">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group full-width">
+                                    <label>Adresse complète *</label>
+                                    <textarea name="address" class="form-input" rows="3" required placeholder="Adresse de livraison détaillée"></textarea>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group full-width">
+                                    <label>Notes (optionnel)</label>
+                                    <textarea name="notes" class="form-input" rows="2" placeholder="Instructions spéciales pour la livraison"></textarea>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <div class="checkout-summary-section">
+                        <h3>Récapitulatif de la commande</h3>
+                        <div class="order-items" id="orderItems"></div>
+                        <div class="order-totals">
+                            <div class="total-row">
+                                <span>Sous-total</span>
+                                <span id="orderSubtotal">0 FCFA</span>
+                            </div>
+                            <div class="total-row">
+                                <span>Livraison</span>
+                                <span id="orderShipping">Gratuite</span>
+                            </div>
+                            <div class="total-row total-final">
+                                <span>Total</span>
+                                <span id="orderTotal">0 FCFA</span>
+                            </div>
+                        </div>
+                        <button type="submit" form="checkoutForm" class="validate-order-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Valider la commande</span>
+                        </button>
+                        <p class="checkout-note">Paiement à la livraison</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="product-modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <span id="modalEmoji"></span>
+                </div>
+                <div class="modal-info">
+                    <div class="modal-category" id="modalCategory"></div>
+                    <h2 class="modal-title" id="modalTitle"></h2>
+                    <div class="modal-price" id="modalPrice"></div>
+                    <p class="modal-description" id="modalDescription"></p>
+                    
+                    <div class="modal-option">
+                        <label class="option-label">Couleur:</label>
+                        <div class="color-options" id="colorOptions">
+                            <button class="color-option active" data-color="Noir">Noir</button>
+                            <button class="color-option" data-color="Marron">Marron</button>
+                            <button class="color-option" data-color="Blanc">Blanc</button>
+                            <button class="color-option" data-color="Bleu">Bleu</button>
+                            <button class="color-option" data-color="Gris">Gris</button>
+                        </div>
+                    </div>
+                    
+                    <div class="modal-option">
+                        <label class="option-label">Taille:</label>
+                        <div class="size-options" id="sizeOptions">
+                        </div>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <button class="modal-add-to-cart" id="modalAddToCart">
+                            Ajouter au panier
+                        </button>
+                        <button class="modal-whatsapp-btn" id="modalWhatsAppBtn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                            Commander via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/navigation.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
